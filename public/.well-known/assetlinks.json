@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.wisu",
+      "sha256_cert_fingerprints": [
+        "5A:B6:27:76:C1:78:B1:3F:6C:24:68:6C:F1:2D:28:D7:5A:9B:A6:0A:BB:C0:74:4C:CC:38:C6:A0:C6:A2:F6:C1"
+      ]
+    }
+  }
+]
