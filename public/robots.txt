@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wisu.app/sitemap.xml
+Sitemap: https://www.wisu.app/sitemap.xml
